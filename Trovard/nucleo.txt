@@ -1,0 +1,2 @@
+﻿S
+git add nucleo.txt
